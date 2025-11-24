@@ -1,0 +1,8 @@
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\bin\Debug\S15_Clase1.exe.config
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\bin\Debug\S15_Clase1.exe
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\bin\Debug\S15_Clase1.pdb
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\obj\Debug\S15_Clase1.csproj.AssemblyReference.cache
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\obj\Debug\S15_Clase1.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\obj\Debug\S15_Clase1.exe
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\obj\Debug\S15_Clase1.pdb
+C:\Users\UCLAB103\Downloads\S15_Clase1\S15_Clase1\obj\Debug\S15_Clase1.exe.config

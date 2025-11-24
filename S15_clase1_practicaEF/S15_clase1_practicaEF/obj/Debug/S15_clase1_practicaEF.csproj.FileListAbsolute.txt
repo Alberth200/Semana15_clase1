@@ -1,0 +1,8 @@
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\obj\Debug\S15_clase1_practicaEF.csproj.AssemblyReference.cache
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\obj\Debug\S15_clase1_practicaEF.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\bin\Debug\S15_clase1_practicaEF.exe.config
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\bin\Debug\S15_clase1_practicaEF.exe
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\bin\Debug\S15_clase1_practicaEF.pdb
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\obj\Debug\S15_clase1_practicaEF.exe
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\obj\Debug\S15_clase1_practicaEF.pdb
+C:\Users\UCLAB103\Downloads\S15_clase1_practicaEF\S15_clase1_practicaEF\obj\Debug\S15_clase1_practicaEF.exe.config
